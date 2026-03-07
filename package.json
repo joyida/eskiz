@@ -1,6 +1,6 @@
 {
   "name": "@joyida/eskiz",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Zero-dependency, fully typed Bun SDK for Eskiz.uz SMS API with namespaced architecture",
   "type": "module",
   "files": [
