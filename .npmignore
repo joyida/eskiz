@@ -1,0 +1,39 @@
+# Source files
+src/
+lib/
+*.ts
+!*.d.ts
+
+# Config files
+tsconfig.json
+.gitignore
+.npmignore
+
+# Development
+node_modules/
+.env
+.env.*
+
+# Build artifacts
+*.tsbuildinfo
+.cache
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Tests
+test/
+tests/
+*.test.ts
+*.spec.ts
+
+# CI/CD
+.gitlab-ci.yml
+
+# Logs
+logs/
+*.log

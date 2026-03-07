@@ -1,0 +1,54 @@
+{
+  "name": "@joyida/eskiz",
+  "version": "0.2.0",
+  "description": "Zero-dependency, fully typed Bun SDK for Eskiz.uz SMS API with namespaced architecture",
+  "type": "module",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "main": "./dist/eskiz.cjs",
+  "module": "./dist/eskiz.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/eskiz.js",
+      "require": "./dist/eskiz.cjs"
+    }
+  },
+  "scripts": {
+    "build": "vite build"
+  },
+  "keywords": [
+    "eskiz",
+    "sms",
+    "uzbekistan",
+    "api",
+    "messaging",
+    "typescript",
+    "zero-dependency",
+    "bun"
+  ],
+  "author": "Joyida Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joyida/eskiz.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joyida/eskiz/issues"
+  },
+  "homepage": "https://github.com/joyida/eskiz#readme",
+  "engines": {
+    "bun": ">=1.3.9"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.9",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-dts": "^4.5.4"
+  }
+}
